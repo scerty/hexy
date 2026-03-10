@@ -1,0 +1,54 @@
+/* ========================================
+   THE STANDARD SECTION
+   ======================================== */
+
+.standard-section {
+  padding: 8rem 0;
+  background: var(--color-bg);
+}
+
+.standard-content {
+  max-width: 800px;
+}
+
+.standard-points {
+  margin-top: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.standard-point {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.point-icon {
+  font-size: 1.5rem;
+  color: var(--color-primary);
+  flex-shrink: 0;
+  margin-top: 0.25rem;
+}
+
+.point-content h4 {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.05em;
+}
+
+.point-content p {
+  color: var(--color-text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .standard-point {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+}

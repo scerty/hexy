@@ -1,0 +1,314 @@
+/* ========================================
+   PLATFORM STACK SECTION
+   ======================================== */
+
+.platform-stack-section {
+  padding: 10rem 0;
+  background: #0a0a0f;
+  color: #fff;
+  position: relative;
+}
+
+.platform-stack-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.06) 50%, transparent 100%);
+}
+
+.platform-stack-section .section-tag {
+  color: var(--accent);
+  background: rgba(0, 201, 167, 0.1);
+  border: 1px solid rgba(0, 201, 167, 0.2);
+}
+
+.platform-stack-section .section-headline {
+  color: #fff;
+  font-size: 3rem;
+  font-weight: 600;
+}
+
+.platform-stack-section .section-description {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.platform-stack-section .section-container {
+  text-align: center;
+}
+
+/* ========================================
+   PLATFORM STACK (IMPROVED VISUAL BALANCE)
+   ======================================== */
+
+.platform-stack {
+  max-width: 1040px;
+  margin: 4.25rem auto 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  background: rgba(255, 255, 255, 0.018);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+/* صفوف تشبه Auterion: عمودين + فواصل dashed */
+.stack-row {
+  display: grid;
+  grid-template-columns: minmax(560px, 1fr) minmax(320px, 420px);
+  align-items: stretch;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.14);
+}
+
+.stack-row:last-child {
+  border-bottom: none;
+}
+
+.stack-visuals {
+  padding: 1.35rem 1.6rem;
+  display: grid;
+  align-content: center;
+  gap: 0.7rem;
+  min-height: 92px;
+}
+
+.stack-info {
+  padding: 1.35rem 1.6rem;
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.012);
+  display: grid;
+  align-content: center;
+}
+
+/* Typography tuning */
+.stack-info h4 {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 650;
+  color: rgba(255, 255, 255, 0.92);
+  margin: 0 0 0.4rem 0;
+  letter-spacing: 0.01em;
+}
+
+.stack-info p {
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.48);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ========== Vehicles Row (Grid بدل flex) ========== */
+.vehicle-icons {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(56px, 1fr));
+  gap: 14px;
+  align-items: center;
+  justify-items: center;
+}
+
+.vehicle-icon {
+  width: 100%;
+  height: 44px;
+  color: rgba(255, 255, 255, 0.32);
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.vehicle-icon:hover {
+  color: rgba(255, 255, 255, 0.62);
+  transform: translateY(-1px);
+}
+
+/* ========== App Tags (Grid يملأ المساحة) ========== */
+.app-tags {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.app-tag {
+  padding: 0.65rem 0.9rem;
+  border-radius: 10px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+  background: rgba(0, 201, 167, 0.08);
+  border: 1px solid rgba(0, 201, 167, 0.22);
+  color: var(--accent);
+}
+
+.app-tag.add-more {
+  border-style: dashed;
+  border-color: rgba(255, 255, 255, 0.16);
+  color: rgba(255, 255, 255, 0.32);
+  background: transparent;
+  font-weight: 700;
+}
+
+/* ========== SDK Tags (Grid + Base strip ممتلئ) ========== */
+.sdk-tags {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.sdk-tag {
+  padding: 0.6rem 0.85rem;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  font-weight: 650;
+  text-align: center;
+  white-space: nowrap;
+  background: rgba(0, 201, 167, 0.06);
+  border: 1px solid rgba(0, 201, 167, 0.18);
+  color: var(--accent);
+}
+
+/* الشريط الكبير مثل Auterion */
+.sdk-base {
+  padding: 0.75rem 1rem;
+  background: rgba(0, 201, 167, 0.1);
+  border: 1px solid rgba(0, 201, 167, 0.22);
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 750;
+  color: var(--accent);
+  text-align: center;
+  margin-top: 0.65rem;
+}
+
+/* ========== UI Blocks ========== */
+.ui-blocks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.ui-block {
+  padding: 0.75rem 1rem;
+  background: rgba(99, 179, 237, 0.06);
+  border: 1px solid rgba(99, 179, 237, 0.16);
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 650;
+  color: #63b3ed;
+  text-align: center;
+}
+
+/* ========== OS Blocks ========== */
+.os-blocks {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 10px;
+}
+
+.os-block {
+  padding: 0.7rem 1rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 650;
+  color: rgba(255, 255, 255, 0.62);
+  text-align: center;
+}
+
+.os-block.secondary {
+  background: rgba(255, 255, 255, 0.02);
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.hardware-block {
+  margin-top: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.35);
+  text-align: center;
+}
+
+/* ========== Responsive ========== */
+@media (max-width: 900px) {
+  .stack-row {
+    grid-template-columns: 1fr;
+  }
+
+  .stack-info {
+    border-left: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .vehicle-icons {
+    grid-template-columns: repeat(5, 48px);
+    justify-content: center;
+  }
+
+  .app-tags,
+  .sdk-tags {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .platform-stack-section .section-headline {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .platform-stack-section {
+    padding: 5rem 0;
+  }
+
+  .vehicle-icons {
+    grid-template-columns: repeat(3, 44px);
+  }
+
+  .ui-blocks,
+  .os-blocks {
+    grid-template-columns: 1fr;
+  }
+}/* Hardware strip (مثل base strip) */
+.hardware-block {
+  margin-top: 0.65rem;
+  padding: 0.75rem 1rem;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 650;
+  color: rgba(255, 255, 255, 0.46);
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 980px) {
+  .stack-row {
+    grid-template-columns: 1fr;
+  }
+
+  .stack-info {
+    border-left: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .vehicle-icons {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .app-tags,
+  .sdk-tags {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ui-blocks {
+    grid-template-columns: 1fr;
+  }
+
+  .os-blocks {
+    grid-template-columns: 1fr;
+  }
+}
